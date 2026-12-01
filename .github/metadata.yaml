@@ -1,0 +1,14 @@
+# .github/metadata.yaml
+description: "Swift implementation of IEC 80000-13: Quantities and units — Part 13: Information science and technology."
+topics:
+  - standards
+  - iec
+  - iec-80000-13
+  - units
+  - binary-prefixes
+  - bit
+  - byte
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
