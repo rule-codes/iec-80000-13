@@ -1,11 +1,16 @@
-import IEC_80000_13_Formatting
-import Testing
+#if Formatter
+    import IEC_80000_13_Formatting
+    import Testing
 
-enum `Byte.Size.System Tests` {}
+    enum `Byte.Size.Scale Tests` {}
 
-extension `Byte.Size.System Tests` {
-    @Suite
-    struct Tests {
+    extension `Byte.Size.Scale Tests` {
+        @Suite struct Test {
+            @Suite struct Unit {}
+        }
+    }
+
+    extension `Byte.Size.Scale Tests`.Test.Unit {
 
         @Test func `binary renders bytes below a kibibyte as bare B`() {
             #expect(512.formatted(.bytes(.binary)) == "512.0 B")
@@ -57,4 +62,4 @@ extension `Byte.Size.System Tests` {
             #expect(1_000_000_000.formatted(.bytes(.decimal)) == "1.0 GB")
         }
     }
-}
+#endif

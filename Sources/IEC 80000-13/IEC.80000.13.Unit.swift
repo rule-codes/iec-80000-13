@@ -1,4 +1,4 @@
-public import IEC_80000_13_Shared
+public import IEC
 
 extension IEC.`80000`.`13` {
 
@@ -10,11 +10,20 @@ extension IEC.`80000`.`13` {
 
         public let bits: Int
 
-        public init(name: String, symbol: String, bits: Int) {
+        public init(name: String, symbol: String, bits: Cardinal) {
             self.name = name
             self.symbol = symbol
-            self.bits = bits
+            self.bits = Int(bitPattern: bits)
         }
+    }
+}
+
+extension IEC.`80000`.`13`.Unit {
+
+    @available(*, deprecated, message: "rewrite: Unit.init(name: $0, symbol: $1, bits: Cardinal(UInt($2)))")
+    @_disfavoredOverload
+    public init(name: String, symbol: String, bits: some BinaryInteger) {
+        self.init(name: name, symbol: symbol, bits: Cardinal(UInt(bits)))
     }
 }
 

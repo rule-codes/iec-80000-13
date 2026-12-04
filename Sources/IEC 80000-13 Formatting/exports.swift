@@ -1,1 +1,3 @@
-@_exported public import Formatter
+#if Formatter
+    @_exported public import Formatter
+#endif

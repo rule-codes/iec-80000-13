@@ -1,4 +1,4 @@
-public import IEC_80000_13_Shared
+public import IEC
 
 extension IEC.`80000`.`13` {
 
@@ -12,11 +12,11 @@ extension IEC.`80000`.`13` {
 
         public let exponent: Int
 
-        public init(name: String, symbol: String, base: Int, exponent: Int) {
+        public init<Integer: BinaryInteger>(name: String, symbol: String, base: Integer, exponent: Integer) {
             self.name = name
             self.symbol = symbol
-            self.base = base
-            self.exponent = exponent
+            self.base = Int(base)
+            self.exponent = Int(exponent)
         }
     }
 }
