@@ -1,6 +1,6 @@
 # iec-80000-13
 
-Use this package when you need the units of information and the binary prefixes of IEC 80000-13, or want to show a byte count as a size such as `1.5 KiB` or `5.2 MB`. Start from `IEC_80000_13.Unit` and `IEC_80000_13.Prefix`. For formatting, add the `IEC 80000-13 Formatting` product, enable the trait `Formatter`, and start from `Byte.Size.Scale.binary` and `.decimal`, as in `n.formatted(.bytes(.binary))`. For the SI decimal prefixes on their own, use swift-iso-80000-1.
+Use this package when you need the units of information and the binary prefixes of IEC 80000-13, or want to show a byte count as a size such as `1.5 KiB` or `5.2 MB`. Start from `IEC_80000_13.Unit` and `IEC_80000_13.Prefix`. For formatting, add the `IEC 80000-13 Formatting` product, enable the trait `Formatter`, and start from `Byte.Size.Scale.binary` and `.decimal`, as in `n.formatted(.bytes(.binary))`. For the SI decimal prefixes on their own, use iso-80000-1.
 
 ## Laws
 
