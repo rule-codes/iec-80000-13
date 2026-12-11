@@ -5,7 +5,6 @@
 
     extension Byte.Size.Scale {
 
-        /// Steps of 1024 through the binary prefixes of IEC 80000-13: `KiB`, `MiB`, `GiB`.
         public static let binary = Self(
             base: 1024,
             unitSymbol: IEC.`80000`.`13`.Unit.byte.symbol,
@@ -14,7 +13,6 @@
             }
         )
 
-        /// Steps of 1000 through the SI prefixes of ISO 80000-1: `kB`, `MB`, `GB`.
         public static let decimal = Self(
             base: 1000,
             unitSymbol: IEC.`80000`.`13`.Unit.byte.symbol,

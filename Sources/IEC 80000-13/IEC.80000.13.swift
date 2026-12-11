@@ -1,3 +1,3 @@
 extension IEC.`80000` {
-    public enum `13` {}
+    @frozen public enum `13` {}
 }

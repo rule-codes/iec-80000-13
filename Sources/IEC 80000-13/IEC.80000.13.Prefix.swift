@@ -2,7 +2,7 @@ public import IEC
 
 extension IEC.`80000`.`13` {
 
-    public struct Prefix {
+    @frozen public struct Prefix {
 
         public let name: String
 
