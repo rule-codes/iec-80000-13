@@ -18,15 +18,6 @@ extension IEC.`80000`.`13` {
     }
 }
 
-extension IEC.`80000`.`13`.Unit {
-
-    @available(*, deprecated, message: "rewrite: Unit.init(name: $0, symbol: $1, bits: Cardinal(UInt($2)))")
-    @_disfavoredOverload
-    public init(name: String, symbol: String, bits: some BinaryInteger) {
-        self.init(name: name, symbol: symbol, bits: Cardinal(UInt(bits)))
-    }
-}
-
 extension IEC.`80000`.`13`.Unit: Sendable {}
 extension IEC.`80000`.`13`.Unit: Hashable {}
 
