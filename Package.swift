@@ -38,8 +38,8 @@ let package = Package(
             name: "IEC 80000-13 Formatting",
             dependencies: [
                 .target(name: "IEC 80000-13"),
-                .product(name: "ISO 80000-1", package: "iso-80000-1"),
-                .product(name: "Formatter", package: "formatter"),
+                .product(name: "ISO 80000-1", package: "iso-80000-1", condition: .when(traits: ["Formatter"])),
+                .product(name: "Formatter", package: "formatter", condition: .when(traits: ["Formatter"])),
             ]
         ),
 
