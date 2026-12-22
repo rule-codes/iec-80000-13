@@ -1,6 +1,6 @@
 public import IEC
 
-extension IEC.`80000`.`13` {
+extension IEC.`8000013` {
 
     @frozen public struct Unit {
 
@@ -18,14 +18,14 @@ extension IEC.`80000`.`13` {
     }
 }
 
-extension IEC.`80000`.`13`.Unit: Sendable {}
-extension IEC.`80000`.`13`.Unit: Hashable {}
+extension IEC.`8000013`.Unit: Sendable {}
+extension IEC.`8000013`.Unit: Hashable {}
 
-extension IEC.`80000`.`13`.Unit: CustomStringConvertible {
+extension IEC.`8000013`.Unit: CustomStringConvertible {
     public var description: String { symbol }
 }
 
-extension IEC.`80000`.`13`.Unit {
+extension IEC.`8000013`.Unit {
 
     public static let bit = Self(name: "bit", symbol: "bit", bits: 1)
 

@@ -1,6 +1,6 @@
 public import IEC
 
-extension IEC.`80000`.`13` {
+extension IEC.`8000013` {
 
     @frozen public struct Prefix {
 
@@ -21,10 +21,10 @@ extension IEC.`80000`.`13` {
     }
 }
 
-extension IEC.`80000`.`13`.Prefix: Sendable {}
-extension IEC.`80000`.`13`.Prefix: Hashable {}
+extension IEC.`8000013`.Prefix: Sendable {}
+extension IEC.`8000013`.Prefix: Hashable {}
 
-extension IEC.`80000`.`13`.Prefix {
+extension IEC.`8000013`.Prefix {
 
     public var factor: Double {
         var result = 1.0
@@ -34,11 +34,11 @@ extension IEC.`80000`.`13`.Prefix {
     }
 }
 
-extension IEC.`80000`.`13`.Prefix: CustomStringConvertible {
+extension IEC.`8000013`.Prefix: CustomStringConvertible {
     public var description: String { symbol }
 }
 
-extension IEC.`80000`.`13`.Prefix {
+extension IEC.`8000013`.Prefix {
 
     public static let kibi = Self(name: "kibi", symbol: "Ki", base: 2, exponent: 10)
 

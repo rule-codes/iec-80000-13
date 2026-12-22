@@ -33,7 +33,6 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ### IEC_80000_13
 
-- `IEC.80000` (enum)
-- `IEC.80000.13` (enum)
-- `IEC.80000.13.Prefix` (struct)
-- `IEC.80000.13.Unit` (struct)
+- `IEC.8000013` (enum)
+- `IEC.8000013.Prefix` (struct)
+- `IEC.8000013.Unit` (struct)

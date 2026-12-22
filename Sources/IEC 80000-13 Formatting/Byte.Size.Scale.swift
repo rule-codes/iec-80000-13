@@ -7,15 +7,15 @@
 
         public static let binary = Self(
             base: 1024,
-            unitSymbol: IEC.`80000`.`13`.Unit.byte.symbol,
-            tiers: IEC.`80000`.`13`.Prefix.all.map { prefix in
+            unitSymbol: IEC.`8000013`.Unit.byte.symbol,
+            tiers: IEC.`8000013`.Prefix.all.map { prefix in
                 Tier(exponent: prefix.exponent / 10, symbol: prefix.symbol)
             }
         )
 
         public static let decimal = Self(
             base: 1000,
-            unitSymbol: IEC.`80000`.`13`.Unit.byte.symbol,
+            unitSymbol: IEC.`8000013`.Unit.byte.symbol,
             tiers: ISO.`800001`.Prefix.multiples
                 .filter { $0.exponent % 3 == 0 }
                 .map { Tier(exponent: $0.exponent / 3, symbol: $0.symbol) }
