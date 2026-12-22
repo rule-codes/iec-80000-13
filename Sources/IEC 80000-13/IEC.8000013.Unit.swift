@@ -18,7 +18,6 @@ extension IEC.`8000013` {
     }
 }
 
-extension IEC.`8000013`.Unit: Sendable {}
 extension IEC.`8000013`.Unit: Hashable {}
 
 extension IEC.`8000013`.Unit: CustomStringConvertible {

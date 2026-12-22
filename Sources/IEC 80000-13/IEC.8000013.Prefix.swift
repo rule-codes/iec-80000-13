@@ -21,7 +21,6 @@ extension IEC.`8000013` {
     }
 }
 
-extension IEC.`8000013`.Prefix: Sendable {}
 extension IEC.`8000013`.Prefix: Hashable {}
 
 extension IEC.`8000013`.Prefix {
