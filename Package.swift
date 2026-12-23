@@ -19,7 +19,7 @@ let package = Package(
         .trait(name: "Formatter", description: "Byte sizes formatted with the IEC 80000-13 binary prefixes or the SI prefixes")
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/iec", branch: "main"),
+        .package(url: "https://github.com/rule-codes/iec-80000", branch: "main"),
         .package(url: "https://github.com/rule-codes/cardinal", branch: "main"),
         .package(url: "https://github.com/rule-codes/iso-80000-1", branch: "main"),
         .package(url: "https://github.com/rule-codes/formatter", branch: "main", traits: ["Byte", "Conversions", "Radix"]),
@@ -29,7 +29,7 @@ let package = Package(
         .target(
             name: "IEC 80000-13",
             dependencies: [
-                .product(name: "IEC", package: "iec"),
+                .product(name: "IEC 80000", package: "iec-80000"),
                 .product(name: "Cardinal", package: "cardinal"),
             ]
         ),

@@ -1,3 +1,5 @@
+public import IEC_80000
+
 extension IEC {
-    @frozen public enum `80000-13` {}
+    public typealias `80000-13` = `80000`.`13`
 }

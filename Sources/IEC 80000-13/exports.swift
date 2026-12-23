@@ -1,2 +1,2 @@
 @_exported public import Cardinal
-@_exported public import IEC
+@_exported public import IEC_80000
