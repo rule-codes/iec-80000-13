@@ -16,7 +16,7 @@
         public static let decimal = Self(
             base: 1000,
             unitSymbol: IEC.`80000-13`.Unit.byte.symbol,
-            tiers: ISO.`800001`.Prefix.multiples
+            tiers: ISO.`80000-1`.Prefix.multiples
                 .filter { $0.exponent % 3 == 0 }
                 .map { Tier(exponent: $0.exponent / 3, symbol: $0.symbol) }
         )
