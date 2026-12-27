@@ -42,4 +42,27 @@ import Testing
     @Test func `description is the symbol`() {
         #expect(String(describing: IEC.`80000`.`13`.Prefix.tebi) == "Ti")
     }
+
+    @Test func `a base or an exponent that no Int holds gives no prefix`() {
+        #expect(IEC.`80000`.`13`.Prefix(name: "", symbol: "", base: UInt.max, exponent: 1) == nil)
+        #expect(IEC.`80000`.`13`.Prefix(name: "", symbol: "", base: 2, exponent: UInt.max) == nil)
+        let robi = IEC.`80000`.`13`.Prefix(name: "robi", symbol: "Ri", base: 2 as UInt8, exponent: 90)
+        #expect(robi?.name == "robi")
+        #expect(robi?.symbol == "Ri")
+        #expect(robi?.base == 2)
+        #expect(robi?.exponent == 90)
+    }
+
+    @Test func `factor of base two is exact from the smallest Double to infinity`() throws {
+        for exponent in -1080...1080 {
+            let prefix = try #require(IEC.`80000`.`13`.Prefix(name: "", symbol: "", base: 2, exponent: exponent))
+            #expect(prefix.factor == Double(sign: .plus, exponent: exponent, significand: 1))
+        }
+    }
+
+    @Test(arguments: [(2, Int.max, Double.infinity), (2, .min, 0), (-1, .max, -1), (-1, .min, 1), (1, .max, 1), (0, .max, 0)])
+    func `factor of the largest exponents is given at once`(base: Int, exponent: Int, factor: Double) throws {
+        let prefix = try #require(IEC.`80000`.`13`.Prefix(name: "", symbol: "", base: base, exponent: exponent))
+        #expect(prefix.factor == factor)
+    }
 }
