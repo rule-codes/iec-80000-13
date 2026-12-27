@@ -31,6 +31,7 @@ let package = Package(
             dependencies: [
                 .product(name: "IEC 80000", package: "iec-80000"),
                 .product(name: "Cardinal", package: "cardinal"),
+                .product(name: "ISO 80000-1", package: "iso-80000-1"),
             ]
         ),
 

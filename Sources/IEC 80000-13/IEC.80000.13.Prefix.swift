@@ -1,4 +1,5 @@
 public import IEC_80000
+import ISO_80000_1
 
 extension IEC.`80000`.`13` {
 
@@ -17,8 +18,8 @@ extension IEC.`80000`.`13` {
 extension IEC.`80000`.`13`.Prefix {
 
     public init?<Integer: BinaryInteger>(name: String, symbol: String, base: Integer, exponent: Integer) {
-        guard let base = Int(exactly: base), let exponent = Int(exactly: exponent) else { return nil }
-        self.init(name: name, symbol: symbol, base: base, exponent: exponent)
+        guard let prefix = ISO.`80000`.`1`.Prefix(name: name, symbol: symbol, base: base, exponent: exponent) else { return nil }
+        self.init(name: prefix.name, symbol: prefix.symbol, base: prefix.base, exponent: prefix.exponent)
     }
 }
 
